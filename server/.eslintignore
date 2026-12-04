@@ -1,0 +1,8 @@
+node_modules/
+uploads/
+build/
+coverage/
+scripts/*.sql
+test_*.js
+debug_*.js
+updateAdminPassword.js

@@ -1,0 +1,16 @@
+{
+  "short_name": "QRDesk",
+  "name": "QRDesk — Gestão de Chamados Técnicos via QR Code",
+  "description": "Plataforma de pronto atendimento técnico e gestão de chamados por sala com QR Code em tempo real",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4F46E5",
+  "background_color": "#0F172A"
+}
